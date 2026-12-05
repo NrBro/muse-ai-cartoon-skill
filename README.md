@@ -63,7 +63,6 @@ This is an **unofficial community skill**. It is not affiliated with, endorsed b
 
 - 🌐 Portfolio: [kazirifat.pro.bd](https://kazirifat.pro.bd)
 - 📊 BTEB Results: [btebresults.com](https://btebresults.com)
-- 📘 Facebook: [facebook.com/rifat660](https://www.facebook.com/rifat660)
 
 ## 📄 License
 
