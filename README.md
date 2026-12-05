@@ -61,7 +61,7 @@ This is an **unofficial community skill**. It is not affiliated with, endorsed b
 
 **Kazi Rifat** ([@NrBro](https://github.com/NrBro)) — Website Developer · Marketing Specialist · Digital Creator
 
-- 🌐 Portfolio: [kazirifat.pro.bd](https://kazirifat.pro.bd)
+- 🌐 Portfolio: [kazirifat.vercel.app](https://kazirifat.vercel.app)
 - 📊 BTEB Results: [btebresults.com](https://btebresults.com)
 
 ## 📄 License
